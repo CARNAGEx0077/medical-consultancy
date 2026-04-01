@@ -313,7 +313,6 @@ img {
   box-shadow: var(--shadow-md);
   transition: var(--transition);
   position: relative;
-  group: country;
 }
 
 .country-card:hover {
@@ -827,6 +826,161 @@ textarea.form-input {
 .reveal.active {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* About Page Specific Styles */
+.page-header {
+  padding: 150px 0 80px;
+  background: linear-gradient(rgba(0, 29, 42, 0.9), rgba(0, 29, 42, 0.9)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover;
+  color: var(--white);
+  text-align: center;
+}
+
+.page-title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: var(--white);
+  animation: slideUp 0.8s ease backwards;
+}
+
+.page-header p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+  animation: slideUp 0.8s ease 0.2s backwards;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.mv-card {
+  background: var(--bg-light);
+  padding: 3rem;
+  border-radius: 20px;
+  border-left: 5px solid var(--primary);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.mv-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.mv-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--secondary);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.mv-card h3 i {
+  color: var(--primary);
+  font-size: 2rem;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.about-stat-card {
+  background: var(--white);
+  padding: 2.5rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  border: 1px solid rgba(0,0,0,0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-stat-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--primary);
+  transform: scaleX(0);
+  transition: var(--transition);
+  transform-origin: left;
+}
+
+.about-stat-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.about-stat-card:hover::after {
+  transform: scaleX(1);
+}
+
+.about-stat-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.about-stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+}
+
+.about-stat-text {
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.cta-banner {
+  background: linear-gradient(135deg, var(--secondary), #003348);
+  padding: 5rem 2rem;
+  text-align: center;
+  color: var(--white);
+  border-radius: 20px;
+  margin: 4rem 0;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--primary);
+}
+
+.cta-banner h2 {
+  color: var(--white);
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
 }
 
 /* Reponsive Design */
